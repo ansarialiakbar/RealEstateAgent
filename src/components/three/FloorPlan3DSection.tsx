@@ -2,7 +2,7 @@
 
 import dynamic from "next/dynamic";
 import { useState } from "react";
-import { Compass, Eye, Layers, RotateCcw } from "lucide-react";
+import { Compass, Eye, Layers, Moon, RotateCcw, Sun } from "lucide-react";
 import type { FloorPlanData } from "@/types/listing";
 import { metresToFeet } from "@/lib/format";
 import { detectDeviceCapability } from "@/lib/webgl";
@@ -34,6 +34,7 @@ export function FloorPlan3DSection({
   const [reducedMotion, setReducedMotion] = useState(false);
   const [selectedRoomId, setSelectedRoomId] = useState<string | null>(null);
   const [resetCounter, setResetCounter] = useState(0);
+  const [lightingMode, setLightingMode] = useState<"day" | "evening">("day");
 
   const selectedRoom = selectedRoomId
     ? plan.rooms.find((r) => r.id === selectedRoomId)
@@ -75,6 +76,34 @@ export function FloorPlan3DSection({
 
         {started && !simpleView && (
           <div className="flex flex-wrap gap-2">
+            <div className="inline-flex rounded-md border border-deep p-0.5" role="group" aria-label="Floor plan lighting">
+              <button
+                type="button"
+                aria-pressed={lightingMode === "day"}
+                onClick={() => setLightingMode("day")}
+                className={`inline-flex min-h-[40px] items-center gap-1 rounded-sm px-2.5 text-[13px] font-medium transition-colors ${
+                  lightingMode === "day"
+                    ? "bg-deep text-cream-on-deep"
+                    : "text-deep hover:bg-surface-muted"
+                }`}
+              >
+                <Sun className="h-3.5 w-3.5 shrink-0" strokeWidth={1.75} aria-hidden="true" />
+                <span>Day</span>
+              </button>
+              <button
+                type="button"
+                aria-pressed={lightingMode === "evening"}
+                onClick={() => setLightingMode("evening")}
+                className={`inline-flex min-h-[40px] items-center gap-1 rounded-sm px-2.5 text-[13px] font-medium transition-colors ${
+                  lightingMode === "evening"
+                    ? "bg-deep text-cream-on-deep"
+                    : "text-deep hover:bg-surface-muted"
+                }`}
+              >
+                <Moon className="h-3.5 w-3.5 shrink-0" strokeWidth={1.75} aria-hidden="true" />
+                <span>Evening</span>
+              </button>
+            </div>
             <button
               type="button"
               onClick={handleResetView}
@@ -153,6 +182,7 @@ export function FloorPlan3DSection({
               selectedRoomId={selectedRoomId}
               resetCounter={resetCounter}
               reducedMotion={reducedMotion}
+              lightingMode={lightingMode}
               onSelectRoom={(id) => setSelectedRoomId(id)}
             />
 

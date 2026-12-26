@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Compass, Layers, MapPin, ShieldAlert } from "lucide-react";
 import { ContactButtons } from "@/components/layout/ContactButtons";
 import { ListingCard } from "@/components/listings/ListingCard";
+import { Tower3DSection } from "@/components/three/Tower3DSection";
 import { siteConfig } from "@/config/site";
 import { listings } from "@/data/listings";
 import { formatInrShort, formatSqft } from "@/lib/format";
@@ -174,6 +175,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Optional 3D tower exterior */}
+      <Tower3DSection />
 
       {/* Mid-page dark green feature band */}
       <section className="surface-deep border-t border-brass bg-deep text-cream-on-deep">

@@ -12,6 +12,7 @@ interface FloorPlan3DCanvasProps {
   selectedRoomId: string | null;
   resetCounter: number;
   reducedMotion: boolean;
+  lightingMode: "day" | "evening";
   onSelectRoom: (roomId: string) => void;
 }
 
@@ -227,10 +228,12 @@ export default function FloorPlan3DCanvas({
   selectedRoomId,
   resetCounter,
   reducedMotion,
+  lightingMode,
   onSelectRoom,
 }: FloorPlan3DCanvasProps) {
   const offsetX = plan.unitWidthM / 2;
   const offsetZ = plan.unitDepthM / 2;
+  const isEvening = lightingMode === "evening";
 
   return (
     <div
@@ -243,9 +246,13 @@ export default function FloorPlan3DCanvas({
         camera={{ position: [0, 12.5, 11.5], fov: 40, near: 0.1, far: 100 }}
         gl={{ antialias: true, powerPreference: "default" }}
       >
-        <color attach="background" args={["#F0EBDF"]} />
-        <ambientLight intensity={0.85} />
-        <directionalLight position={[8, 14, 10]} intensity={0.9} color="#FFF9EE" />
+        <color attach="background" args={[isEvening ? "#10231C" : "#F0EBDF"]} />
+        <ambientLight intensity={isEvening ? 0.5 : 0.85} />
+        <directionalLight
+          position={[8, 14, 10]}
+          intensity={isEvening ? 0.65 : 0.9}
+          color={isEvening ? "#EBD8AE" : "#FFF9EE"}
+        />
 
         {/* Base plinth */}
         <mesh position={[0, -0.06, 0]}>
