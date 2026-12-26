@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { Compass, Layers, MapPin, ShieldAlert } from "lucide-react";
 import { ContactButtons } from "@/components/layout/ContactButtons";
+import { ListingCard } from "@/components/listings/ListingCard";
 import { siteConfig } from "@/config/site";
+import { listings } from "@/data/listings";
 
 export default function HomePage() {
   return (
@@ -27,16 +29,16 @@ export default function HomePage() {
 
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <Link
-                href="/#residences"
+                href="/listings"
                 className="inline-flex min-h-[44px] items-center justify-center rounded-md bg-bronze px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-bronze-dark"
               >
                 Explore residences
               </Link>
               <Link
-                href="/#overview"
+                href="/listings/sample-3bhk"
                 className="inline-flex min-h-[44px] items-center justify-center rounded-md border border-border-strong bg-surface px-5 py-2.5 text-sm font-medium text-ink transition-colors hover:bg-surface-muted"
               >
-                Project overview
+                Featured 3BHK
               </Link>
             </div>
 
@@ -121,58 +123,29 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Residences shell (populated from src/data/listings.ts in Task 2) */}
+      {/* Residences */}
       <section id="residences" className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
-        <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h2 className="font-serif text-3xl font-medium text-ink">
               Sample residences
             </h2>
             <p className="mt-2 max-w-[60ch] text-sm text-ink-muted">
-              Home shell for the three fictional configurations at{" "}
-              {siteConfig.projectName}. Full catalog, filters, and detail views
-              will be added in Task 2.
+              Three fictional configurations at {siteConfig.projectName}. All prices,
+              areas, and plans are sample data.
             </p>
           </div>
+          <Link
+            href="/listings"
+            className="inline-flex min-h-[44px] items-center justify-center rounded-md border border-border-strong bg-surface px-4 text-sm font-medium text-ink transition-colors hover:bg-surface-muted"
+          >
+            Filter all units
+          </Link>
         </div>
 
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {[
-            {
-              title: "Featured 3BHK Residence",
-              detail: "Photos, 2D plan, 360° tour (4 rooms), and 3D floor plan",
-              status: "Task 2–4",
-            },
-            {
-              title: "Sample 2BHK Residence",
-              detail: "Photos and 2D floor plan (no 3D)",
-              status: "Task 2",
-            },
-            {
-              title: "Sample 1BHK Residence",
-              detail: "Photos and 2D schematic plan (no 3D)",
-              status: "Task 2",
-            },
-          ].map((item) => (
-            <article
-              key={item.title}
-              className="flex flex-col justify-between rounded-lg border border-border bg-surface p-5"
-            >
-              <div>
-                <p className="text-xs font-medium text-bronze-dark">
-                  Sample unit · {item.status}
-                </p>
-                <h3 className="mt-2 font-serif text-xl font-medium text-ink">
-                  {item.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-                  {item.detail}
-                </p>
-              </div>
-              <p className="mt-5 border-t border-border pt-3 text-xs text-ink-muted">
-                Listing data connects in Task 2.
-              </p>
-            </article>
+          {listings.map((listing) => (
+            <ListingCard key={listing.id} listing={listing} />
           ))}
         </div>
       </section>

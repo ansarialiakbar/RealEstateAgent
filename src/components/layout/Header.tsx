@@ -32,7 +32,7 @@ export function Header() {
             Home
           </Link>
           <Link
-            href="/#residences"
+            href="/listings"
             className="inline-flex min-h-[44px] items-center rounded-md px-3 text-sm font-medium text-ink-muted transition-colors hover:bg-surface-muted hover:text-ink"
           >
             Residences

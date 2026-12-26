@@ -44,5 +44,5 @@ All content in this repository is fictional sample data for demonstration purpos
 
 ## Media Assets
 - **Fonts**: `Newsreader` and `DM Sans` via Google Fonts (`next/font/google`, SIL Open Font License 1.1).
-- **Placeholder photos**: To be added in Task 2 (CC0 or generated, recorded here).
+- **Placeholder photos**: Custom flat SVG architectural illustrations generated directly for this demo (`public/images/sample-*.svg`), CC0 / project-owned placeholder art with zero external hotlinks.
 - **Placeholder 360° panoramas**: To be added in Task 3 under `public/tours/sample-3bhk/` (CC0 local files, no hotlinking, recorded here).

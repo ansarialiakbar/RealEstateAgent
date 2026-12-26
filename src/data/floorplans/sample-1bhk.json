@@ -1,0 +1,50 @@
+{
+  "listingId": "sample-1bhk",
+  "unitWidthM": 7.2,
+  "unitDepthM": 6.4,
+  "wallHeightM": 2.9,
+  "wallThicknessM": 0.16,
+  "notes": "Fictional sample 1BHK schematic layout (2D plan only). Dimensions are indicative placeholders.",
+  "rooms": [
+    {
+      "id": "living-room",
+      "label": "Living Room",
+      "x": 0.2,
+      "z": 0.2,
+      "width": 4.0,
+      "depth": 3.6,
+      "floorColor": "#EFECE5",
+      "furniture": []
+    },
+    {
+      "id": "kitchen",
+      "label": "Kitchen",
+      "x": 4.2,
+      "z": 0.2,
+      "width": 2.8,
+      "depth": 2.8,
+      "floorColor": "#EAE5DB",
+      "furniture": []
+    },
+    {
+      "id": "bedroom",
+      "label": "Bedroom",
+      "x": 0.2,
+      "z": 3.8,
+      "width": 4.0,
+      "depth": 2.4,
+      "floorColor": "#EFECE5",
+      "furniture": []
+    },
+    {
+      "id": "balcony",
+      "label": "Balcony",
+      "x": 4.2,
+      "z": 3.0,
+      "width": 2.8,
+      "depth": 1.4,
+      "floorColor": "#E3DED4",
+      "furniture": []
+    }
+  ]
+}

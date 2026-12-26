@@ -1,0 +1,60 @@
+{
+  "listingId": "sample-2bhk",
+  "unitWidthM": 9.4,
+  "unitDepthM": 7.6,
+  "wallHeightM": 2.9,
+  "wallThicknessM": 0.18,
+  "notes": "Fictional sample 2BHK layout (2D plan only). Dimensions are indicative placeholders.",
+  "rooms": [
+    {
+      "id": "living-room",
+      "label": "Living & Dining",
+      "x": 0.2,
+      "z": 0.2,
+      "width": 4.8,
+      "depth": 4.0,
+      "floorColor": "#EFECE5",
+      "furniture": []
+    },
+    {
+      "id": "balcony",
+      "label": "Balcony",
+      "x": 0.2,
+      "z": 4.2,
+      "width": 4.8,
+      "depth": 1.3,
+      "floorColor": "#E3DED4",
+      "furniture": []
+    },
+    {
+      "id": "kitchen",
+      "label": "Kitchen",
+      "x": 5.0,
+      "z": 0.2,
+      "width": 2.4,
+      "depth": 3.0,
+      "floorColor": "#EAE5DB",
+      "furniture": []
+    },
+    {
+      "id": "master-bedroom",
+      "label": "Master Bedroom",
+      "x": 5.0,
+      "z": 3.2,
+      "width": 4.2,
+      "depth": 4.2,
+      "floorColor": "#EFECE5",
+      "furniture": []
+    },
+    {
+      "id": "bedroom-2",
+      "label": "Bedroom 2",
+      "x": 0.2,
+      "z": 5.5,
+      "width": 4.8,
+      "depth": 1.9,
+      "floorColor": "#EFECE5",
+      "furniture": []
+    }
+  ]
+}
