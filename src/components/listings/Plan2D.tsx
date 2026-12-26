@@ -27,10 +27,10 @@ export function Plan2D({ plan, onSelectRoom }: Plan2DProps) {
   return (
     <div className="rounded-lg border border-border bg-surface p-4 sm:p-5">
       <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
-        <h3 className="font-serif text-xl font-medium text-ink">
+        <h3 className="font-serif text-2xl font-medium text-ink">
           2D floor plan (indicative)
         </h3>
-        <span className="text-xs text-ink-muted">Tap a room to view dimensions</span>
+        <span className="text-[13px] text-ink-muted">Tap a room to view dimensions</span>
       </div>
 
       <div className="mt-4 overflow-x-auto rounded-md border border-border bg-bg p-3">
@@ -46,7 +46,7 @@ export function Plan2D({ plan, onSelectRoom }: Plan2DProps) {
             width={plan.unitWidthM * SCALE}
             height={plan.unitDepthM * SCALE}
             fill="#FFFFFF"
-            stroke="#1F201E"
+            stroke="#123B2E"
             strokeWidth={3}
           />
 
@@ -56,7 +56,7 @@ export function Plan2D({ plan, onSelectRoom }: Plan2DProps) {
             const w = room.width * SCALE;
             const h = room.depth * SCALE;
             const active = room.id === selectedRoom?.id;
-            const fontSize = Math.max(10, Math.min(13, Math.min(w, h) / 7));
+            const fontSize = Math.max(11, Math.min(13, Math.min(w, h) / 7));
 
             return (
               <g
@@ -79,8 +79,8 @@ export function Plan2D({ plan, onSelectRoom }: Plan2DProps) {
                   y={y}
                   width={w}
                   height={h}
-                  fill={active ? "#E7D9C6" : room.floorColor}
-                  stroke={active ? "#6F502C" : "#857D70"}
+                  fill={active ? "#D9E4DE" : room.floorColor}
+                  stroke={active ? "#123B2E" : "#857D70"}
                   strokeWidth={active ? 2.5 : 1.5}
                 />
                 <text
@@ -89,7 +89,7 @@ export function Plan2D({ plan, onSelectRoom }: Plan2DProps) {
                   textAnchor="middle"
                   fontSize={fontSize}
                   fontWeight={600}
-                  fill="#1F201E"
+                  fill="#1B1A17"
                 >
                   {room.label}
                 </text>
@@ -97,8 +97,8 @@ export function Plan2D({ plan, onSelectRoom }: Plan2DProps) {
                   x={x + w / 2}
                   y={y + h / 2 + fontSize + 1}
                   textAnchor="middle"
-                  fontSize={Math.max(9, fontSize - 2)}
-                  fill="#57534C"
+                  fontSize={Math.max(10, fontSize - 1)}
+                  fill="#555048"
                 >
                   {room.width.toFixed(1)}×{room.depth.toFixed(1)} m
                 </text>
@@ -109,10 +109,10 @@ export function Plan2D({ plan, onSelectRoom }: Plan2DProps) {
       </div>
 
       {selectedRoom && (
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-md border border-border-strong bg-surface-muted px-4 py-3 text-sm">
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-md border border-border-strong bg-surface-muted px-4 py-3">
           <div>
-            <p className="font-medium text-ink">{selectedRoom.label}</p>
-            <p className="mt-0.5 tabular-nums text-xs text-ink-muted">
+            <p className="text-base font-medium text-ink">{selectedRoom.label}</p>
+            <p className="mt-0.5 tabular-nums text-[13px] text-ink-muted">
               {selectedRoom.width.toFixed(1)} m × {selectedRoom.depth.toFixed(1)} m (
               {metresToFeet(selectedRoom.width)} ft × {metresToFeet(selectedRoom.depth)} ft)
             </p>
@@ -120,7 +120,7 @@ export function Plan2D({ plan, onSelectRoom }: Plan2DProps) {
           {selectedRoom.tourRoomId && (
             <a
               href="#tour-360"
-              className="inline-flex min-h-[44px] items-center rounded-md border border-border-strong bg-surface px-3 text-xs font-medium text-bronze-dark transition-colors hover:bg-bg"
+              className="inline-flex min-h-[44px] items-center rounded-md bg-deep px-3.5 text-[13px] font-medium text-cream-on-deep transition-colors hover:bg-brass hover:text-deep"
             >
               View 360° tour below
             </a>
@@ -128,7 +128,7 @@ export function Plan2D({ plan, onSelectRoom }: Plan2DProps) {
         </div>
       )}
 
-      <p className="mt-3 text-xs text-ink-muted">{plan.notes}</p>
+      <p className="mt-3 text-[13px] text-ink-muted">{plan.notes}</p>
     </div>
   );
 }

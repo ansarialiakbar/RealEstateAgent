@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="3BHK Living and Dining placeholder illustration">
-  <rect width="800" height="500" fill="#F7F4EE"/>
-  <rect x="48" y="48" width="704" height="404" rx="8" fill="#EDE8DF" stroke="#D8D1C5" stroke-width="2"/>
+  <rect width="800" height="500" fill="#FAF7F0"/>
+  <rect x="48" y="48" width="704" height="404" rx="8" fill="#F0EBDF" stroke="#D8D1C5" stroke-width="2"/>
   <rect x="120" y="250" width="560" height="18" fill="#D8D1C5"/>
   <rect x="160" y="130" width="170" height="120" fill="#FFFFFF" stroke="#857D70" stroke-width="2"/>
   <line x1="245" y1="130" x2="245" y2="250" stroke="#D8D1C5" stroke-width="2"/>
   <line x1="160" y1="190" x2="330" y2="190" stroke="#D8D1C5" stroke-width="2"/>
-  <rect x="380" y="205" width="240" height="45" rx="4" fill="#8A6539"/>
-  <rect x="390" y="180" width="220" height="28" rx="4" fill="#6F502C"/>
-  <rect x="435" y="268" width="130" height="24" rx="3" fill="#57534C"/>
-  <rect x="645" y="160" width="24" height="90" fill="#1F201E"/>
-  <rect x="632" y="142" width="50" height="22" rx="2" fill="#EDE8DF" stroke="#857D70" stroke-width="2"/>
-  <text x="400" y="358" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#1F201E">3BHK — Living &amp; Dining</text>
-  <text x="400" y="392" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#57534C">Sample Heights · Placeholder Illustration</text>
-  <text x="400" y="420" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#6F502C">Demo / sample content — fictional property</text>
+  <rect x="380" y="205" width="240" height="45" rx="4" fill="#123B2E"/>
+  <rect x="390" y="180" width="220" height="28" rx="4" fill="#7A5A12"/>
+  <rect x="435" y="268" width="130" height="24" rx="3" fill="#555048"/>
+  <rect x="645" y="160" width="24" height="90" fill="#123B2E"/>
+  <rect x="632" y="142" width="50" height="22" rx="2" fill="#F0EBDF" stroke="#857D70" stroke-width="2"/>
+  <text x="400" y="358" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#123B2E">3BHK — Living &amp; Dining</text>
+  <text x="400" y="392" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#555048">Sample Heights · Placeholder Illustration</text>
+  <text x="400" y="420" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#7A5A12">Demo / sample content — fictional property</text>
 </svg>

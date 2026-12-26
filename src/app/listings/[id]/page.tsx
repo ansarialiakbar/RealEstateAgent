@@ -48,7 +48,7 @@ export default async function ListingDetailPage({
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
       <Link
         href="/listings"
-        className="inline-flex min-h-[44px] items-center gap-2 rounded-md border border-border-strong bg-surface px-3.5 text-sm font-medium text-ink transition-colors hover:bg-surface-muted"
+        className="inline-flex min-h-[44px] items-center gap-2 rounded-md border border-deep bg-surface px-3.5 text-base font-medium text-deep transition-colors hover:bg-surface-muted"
       >
         <ArrowLeft className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden="true" />
         <span>All residences</span>
@@ -60,44 +60,44 @@ export default async function ListingDetailPage({
         </div>
 
         <aside className="rounded-lg border border-border bg-surface p-5 sm:p-6 lg:col-span-5">
-          <p className="text-xs font-medium text-bronze-dark">
+          <p className="text-[13px] font-medium text-brass-text">
             {listing.bhk} BHK · {listing.status} · Sample data
           </p>
-          <h1 className="mt-2 font-serif text-3xl font-medium leading-tight text-ink">
+          <h1 className="mt-2 font-serif text-3xl font-medium leading-tight text-ink sm:text-4xl">
             {listing.title}
           </h1>
-          <p className="mt-2 text-sm text-ink-muted">
+          <p className="mt-2 text-base text-ink-muted">
             {siteConfig.projectName} · {listing.locality}
           </p>
 
           <dl className="mt-5 grid grid-cols-2 gap-4 border-y border-border py-4">
             <div>
-              <dt className="text-xs text-ink-muted">Guide price (sample)</dt>
-              <dd className="mt-1 text-xl font-semibold tabular-nums text-ink">
+              <dt className="text-[13px] text-ink-muted">Guide price (sample)</dt>
+              <dd className="mt-1 font-serif text-2xl font-medium tabular-nums text-ink">
                 {formatInrShort(listing.priceInr)}
               </dd>
             </div>
             <div>
-              <dt className="text-xs text-ink-muted">Carpet area</dt>
-              <dd className="mt-1 text-xl font-semibold tabular-nums text-ink">
+              <dt className="text-[13px] text-ink-muted">Carpet area</dt>
+              <dd className="mt-1 font-serif text-2xl font-medium tabular-nums text-ink">
                 {formatSqft(listing.carpetAreaSqft)}
               </dd>
             </div>
             <div>
-              <dt className="text-xs text-ink-muted">Floor</dt>
-              <dd className="mt-0.5 text-sm font-medium text-ink">{listing.floor}</dd>
+              <dt className="text-[13px] text-ink-muted">Floor</dt>
+              <dd className="mt-0.5 text-base font-medium text-ink">{listing.floor}</dd>
             </div>
             <div>
-              <dt className="text-xs text-ink-muted">Facing</dt>
-              <dd className="mt-0.5 text-sm font-medium text-ink">{listing.facing}</dd>
+              <dt className="text-[13px] text-ink-muted">Facing</dt>
+              <dd className="mt-0.5 text-base font-medium text-ink">{listing.facing}</dd>
             </div>
           </dl>
 
-          <p className="mt-4 text-sm leading-relaxed text-ink-muted">
+          <p className="mt-4 text-base leading-relaxed text-ink-muted">
             {listing.summary}
           </p>
 
-          <p className="mt-4 text-xs text-ink-muted">
+          <p className="mt-4 text-[13px] text-ink-muted">
             RERA reference: <span className="text-ink">{listing.reraNumber}</span>
           </p>
 
@@ -120,11 +120,11 @@ export default async function ListingDetailPage({
               aria-label="3D floor plan preview"
               className="rounded-lg border border-border bg-surface p-5"
             >
-              <Layers className="h-5 w-5 text-bronze-dark" strokeWidth={1.75} aria-hidden="true" />
-              <h2 className="mt-2 font-serif text-xl font-medium text-ink">
+              <Layers className="h-6 w-6 text-brass-text" strokeWidth={1.75} aria-hidden="true" />
+              <h2 className="mt-2 font-serif text-2xl font-medium text-ink">
                 Lightweight 3D floor plan
               </h2>
-              <p className="mt-1.5 text-sm text-ink-muted">
+              <p className="mt-1.5 text-base text-ink-muted">
                 Procedural 3D plan with minimal block furniture and room labels will
                 mount here on demand in Task 4.
               </p>
@@ -137,15 +137,15 @@ export default async function ListingDetailPage({
 
         <aside className="space-y-6 lg:col-span-4">
           <section className="rounded-lg border border-border bg-surface p-5">
-            <h2 className="font-serif text-xl font-medium text-ink">
+            <h2 className="font-serif text-2xl font-medium text-ink">
               Amenities (sample)
             </h2>
-            <ul className="mt-4 space-y-2.5 text-sm text-ink">
+            <ul className="mt-4 space-y-2.5 text-base text-ink">
               {listing.amenities.map((amenity) => (
                 <li key={amenity} className="flex items-start gap-2.5">
                   <Check
-                    className="mt-0.5 h-4 w-4 shrink-0 text-bronze-dark"
-                    strokeWidth={1.75}
+                    className="mt-1 h-4 w-4 shrink-0 text-brass-text"
+                    strokeWidth={2}
                     aria-hidden="true"
                   />
                   <span>{amenity}</span>
@@ -155,10 +155,10 @@ export default async function ListingDetailPage({
           </section>
 
           <section className="rounded-lg border border-border bg-surface-muted p-5">
-            <h2 className="font-serif text-lg font-medium text-ink">
+            <h2 className="font-serif text-xl font-medium text-ink">
               Site visit &amp; brochure
             </h2>
-            <p className="mt-1.5 text-xs leading-relaxed text-ink-muted">
+            <p className="mt-1.5 text-[14px] leading-relaxed text-ink-muted">
               The WhatsApp-prefilled site visit form and sample brochure placeholder
               will be added in Task 5.
             </p>

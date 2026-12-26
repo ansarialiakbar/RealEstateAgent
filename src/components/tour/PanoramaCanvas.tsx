@@ -56,7 +56,7 @@ export default function PanoramaCanvas({
         moveSpeed: 1,
         touchmoveTwoFingers: true,
         mousewheelCtrlKey: true,
-        navbar: ["zoom", "move", "caption", "fullscreen"],
+        navbar: ["zoom", "move", "fullscreen"],
         loadingTxt: "Loading room panorama…",
         plugins: [
           [MarkersPlugin, {}],
@@ -120,7 +120,7 @@ export default function PanoramaCanvas({
     <div
       ref={containerRef}
       style={{ touchAction: "pan-y" }}
-      className="h-[340px] w-full overflow-hidden rounded-md border border-border bg-surface-muted sm:h-[420px]"
+      className="h-[340px] w-full overflow-hidden rounded-md border border-deep bg-deep sm:h-[420px]"
       aria-label="Interactive 360 degree room panorama"
     />
   );

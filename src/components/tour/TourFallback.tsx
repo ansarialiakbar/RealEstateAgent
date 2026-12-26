@@ -25,12 +25,12 @@ export function TourFallback({
   return (
     <div className="space-y-4">
       {reason && (
-        <p className="rounded-md border border-border-strong bg-surface-muted px-3.5 py-2 text-xs text-ink">
+        <p className="rounded-md border border-border-strong bg-surface-muted px-3.5 py-2 text-[13px] text-ink">
           {reason}
         </p>
       )}
 
-      <div className="overflow-hidden rounded-md border border-border bg-surface-muted">
+      <div className="relative overflow-hidden rounded-md border border-deep bg-deep">
         <img
           src={activeRoom.panoramaUrl}
           alt={`Flat panorama preview of ${activeRoom.name} (placeholder CC0 photo)`}
@@ -38,6 +38,9 @@ export function TourFallback({
           height={1024}
           className="aspect-[2/1] w-full object-cover"
         />
+        <span className="absolute left-3 top-3 rounded-md border border-brass bg-deep px-3 py-1 text-[13px] font-medium text-cream-on-deep">
+          {activeRoom.name}
+        </span>
       </div>
 
       <div className="flex flex-wrap items-center justify-between gap-3">
@@ -50,10 +53,10 @@ export function TourFallback({
                 type="button"
                 aria-pressed={active}
                 onClick={() => onSelectRoom(room.id)}
-                className={`min-h-[44px] rounded-md border px-3 text-sm font-medium transition-colors ${
+                className={`min-h-[44px] rounded-md border px-3.5 text-sm font-medium transition-colors ${
                   active
-                    ? "border-bronze-dark bg-bronze text-white"
-                    : "border-border-strong bg-surface text-ink hover:bg-surface-muted"
+                    ? "border-brass bg-brass text-deep"
+                    : "border-deep bg-deep text-cream-on-deep hover:bg-brass hover:text-deep"
                 }`}
               >
                 {room.name}
@@ -66,7 +69,7 @@ export function TourFallback({
           <button
             type="button"
             onClick={onTryInteractive}
-            className="min-h-[44px] rounded-md border border-border-strong bg-surface px-3.5 text-sm font-medium text-ink transition-colors hover:bg-surface-muted"
+            className="min-h-[44px] rounded-md border border-deep bg-surface px-4 text-sm font-medium text-deep transition-colors hover:bg-surface-muted"
           >
             Try interactive 360°
           </button>

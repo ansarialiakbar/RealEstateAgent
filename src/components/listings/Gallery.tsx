@@ -26,7 +26,7 @@ export function Gallery({ images }: GalleryProps) {
       </div>
 
       <div className="flex flex-col gap-3 p-4">
-        <p className="text-xs text-ink-muted">{active.caption}</p>
+        <p className="text-[13px] text-ink-muted">{active.caption}</p>
 
         {images.length > 1 && (
           <div className="grid grid-cols-3 gap-2.5 sm:grid-cols-4" role="group" aria-label="Select gallery image">
@@ -41,7 +41,7 @@ export function Gallery({ images }: GalleryProps) {
                   onClick={() => setActiveIndex(idx)}
                   className={`min-h-[44px] overflow-hidden rounded-md border p-0.5 transition-colors ${
                     selected
-                      ? "border-2 border-bronze-dark bg-surface-muted"
+                      ? "border-2 border-deep bg-surface-muted"
                       : "border-border-strong bg-surface hover:bg-surface-muted"
                   }`}
                 >
