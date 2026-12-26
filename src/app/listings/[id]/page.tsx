@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Check, Layers } from "lucide-react";
+import { ArrowLeft, Check } from "lucide-react";
 import { ContactButtons } from "@/components/layout/ContactButtons";
 import { EmiCalculator } from "@/components/listings/EmiCalculator";
+import { ExperiencePanel } from "@/components/listings/ExperiencePanel";
 import { Gallery } from "@/components/listings/Gallery";
 import { MapPlaceholder } from "@/components/listings/MapPlaceholder";
 import { Plan2D } from "@/components/listings/Plan2D";
-import { TourSection } from "@/components/tour/TourSection";
 import { siteConfig } from "@/config/site";
 import { getListingById, listings } from "@/data/listings";
 import { formatInrShort, formatSqft } from "@/lib/format";
@@ -113,22 +113,12 @@ export default async function ListingDetailPage({
         <div className="space-y-8 lg:col-span-8">
           <Plan2D plan={listing.floorPlan} />
 
-          {listing.tour && <TourSection tour={listing.tour} />}
-
-          {listing.has3dPlan && (
-            <section
-              aria-label="3D floor plan preview"
-              className="rounded-lg border border-border bg-surface p-5"
-            >
-              <Layers className="h-6 w-6 text-brass-text" strokeWidth={1.75} aria-hidden="true" />
-              <h2 className="mt-2 font-serif text-2xl font-medium text-ink">
-                Lightweight 3D floor plan
-              </h2>
-              <p className="mt-1.5 text-base text-ink-muted">
-                Procedural 3D plan with minimal block furniture and room labels will
-                mount here on demand in Task 4.
-              </p>
-            </section>
+          {(listing.has3dPlan || listing.tour) && (
+            <ExperiencePanel
+              plan={listing.floorPlan}
+              tour={listing.tour}
+              has3dPlan={listing.has3dPlan}
+            />
           )}
 
           <EmiCalculator defaultPriceInr={listing.priceInr} />
