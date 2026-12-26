@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Check, Compass, Layers } from "lucide-react";
+import { ArrowLeft, Check, Layers } from "lucide-react";
 import { ContactButtons } from "@/components/layout/ContactButtons";
 import { EmiCalculator } from "@/components/listings/EmiCalculator";
 import { Gallery } from "@/components/listings/Gallery";
 import { MapPlaceholder } from "@/components/listings/MapPlaceholder";
 import { Plan2D } from "@/components/listings/Plan2D";
+import { TourSection } from "@/components/tour/TourSection";
 import { siteConfig } from "@/config/site";
 import { getListingById, listings } from "@/data/listings";
 import { formatInrShort, formatSqft } from "@/lib/format";
@@ -112,32 +113,21 @@ export default async function ListingDetailPage({
         <div className="space-y-8 lg:col-span-8">
           <Plan2D plan={listing.floorPlan} />
 
+          {listing.tour && <TourSection tour={listing.tour} />}
+
           {listing.has3dPlan && (
             <section
-              aria-label="Virtual tour and 3D floor plan preview"
-              className="grid gap-4 sm:grid-cols-2"
+              aria-label="3D floor plan preview"
+              className="rounded-lg border border-border bg-surface p-5"
             >
-              <div className="rounded-lg border border-border bg-surface p-5">
-                <Compass className="h-5 w-5 text-bronze-dark" strokeWidth={1.75} aria-hidden="true" />
-                <h2 className="mt-2 font-serif text-xl font-medium text-ink">
-                  360° room tour
-                </h2>
-                <p className="mt-1.5 text-sm text-ink-muted">
-                  Four connected rooms with hotspots (living, kitchen, master bedroom,
-                  balcony) will mount here lazily in Task 3.
-                </p>
-              </div>
-
-              <div className="rounded-lg border border-border bg-surface p-5">
-                <Layers className="h-5 w-5 text-bronze-dark" strokeWidth={1.75} aria-hidden="true" />
-                <h2 className="mt-2 font-serif text-xl font-medium text-ink">
-                  Lightweight 3D floor plan
-                </h2>
-                <p className="mt-1.5 text-sm text-ink-muted">
-                  Procedural 3D plan with minimal block furniture and room labels will
-                  mount here on demand in Task 4.
-                </p>
-              </div>
+              <Layers className="h-5 w-5 text-bronze-dark" strokeWidth={1.75} aria-hidden="true" />
+              <h2 className="mt-2 font-serif text-xl font-medium text-ink">
+                Lightweight 3D floor plan
+              </h2>
+              <p className="mt-1.5 text-sm text-ink-muted">
+                Procedural 3D plan with minimal block furniture and room labels will
+                mount here on demand in Task 4.
+              </p>
             </section>
           )}
 

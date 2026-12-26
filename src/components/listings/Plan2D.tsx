@@ -118,9 +118,12 @@ export function Plan2D({ plan, onSelectRoom }: Plan2DProps) {
             </p>
           </div>
           {selectedRoom.tourRoomId && (
-            <span className="rounded-md border border-border-strong bg-surface px-2.5 py-1 text-xs font-medium text-bronze-dark">
-              360° room ready in Task 3
-            </span>
+            <a
+              href="#tour-360"
+              className="inline-flex min-h-[44px] items-center rounded-md border border-border-strong bg-surface px-3 text-xs font-medium text-bronze-dark transition-colors hover:bg-bg"
+            >
+              View 360° tour below
+            </a>
           )}
         </div>
       )}

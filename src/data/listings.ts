@@ -44,6 +44,103 @@ export const listings: readonly Listing[] = [
       },
     ],
     floorPlan: sample3bhkPlan as Listing["floorPlan"],
+    tour: {
+      initialRoomId: "living-room",
+      rooms: [
+        {
+          id: "living-room",
+          name: "Living & Dining",
+          panoramaUrl: "/tours/sample-3bhk/living-room.jpg",
+          yaw: 0,
+          pitch: 0,
+          hotspots: [
+            {
+              id: "lr-to-kitchen",
+              targetRoomId: "kitchen",
+              yaw: 1.1,
+              pitch: -0.08,
+              label: "Kitchen",
+            },
+            {
+              id: "lr-to-balcony",
+              targetRoomId: "balcony",
+              yaw: -1.4,
+              pitch: -0.05,
+              label: "Balcony",
+            },
+            {
+              id: "lr-to-master",
+              targetRoomId: "master-bedroom",
+              yaw: 2.5,
+              pitch: -0.08,
+              label: "Master Bedroom",
+            },
+          ],
+        },
+        {
+          id: "kitchen",
+          name: "Kitchen",
+          panoramaUrl: "/tours/sample-3bhk/kitchen.jpg",
+          yaw: 0,
+          pitch: 0,
+          hotspots: [
+            {
+              id: "k-to-living",
+              targetRoomId: "living-room",
+              yaw: 3.0,
+              pitch: -0.08,
+              label: "Living & Dining",
+            },
+            {
+              id: "k-to-master",
+              targetRoomId: "master-bedroom",
+              yaw: -1.2,
+              pitch: -0.08,
+              label: "Master Bedroom",
+            },
+          ],
+        },
+        {
+          id: "master-bedroom",
+          name: "Master Bedroom",
+          panoramaUrl: "/tours/sample-3bhk/master-bedroom.jpg",
+          yaw: 0,
+          pitch: 0,
+          hotspots: [
+            {
+              id: "mb-to-living",
+              targetRoomId: "living-room",
+              yaw: -2.2,
+              pitch: -0.08,
+              label: "Living & Dining",
+            },
+            {
+              id: "mb-to-kitchen",
+              targetRoomId: "kitchen",
+              yaw: 1.4,
+              pitch: -0.08,
+              label: "Kitchen",
+            },
+          ],
+        },
+        {
+          id: "balcony",
+          name: "Balcony",
+          panoramaUrl: "/tours/sample-3bhk/balcony.jpg",
+          yaw: 0,
+          pitch: 0,
+          hotspots: [
+            {
+              id: "b-to-living",
+              targetRoomId: "living-room",
+              yaw: 3.1,
+              pitch: -0.05,
+              label: "Living & Dining",
+            },
+          ],
+        },
+      ],
+    },
   },
   {
     id: "sample-2bhk",

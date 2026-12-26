@@ -45,4 +45,8 @@ All content in this repository is fictional sample data for demonstration purpos
 ## Media Assets
 - **Fonts**: `Newsreader` and `DM Sans` via Google Fonts (`next/font/google`, SIL Open Font License 1.1).
 - **Placeholder photos**: Custom flat SVG architectural illustrations generated directly for this demo (`public/images/sample-*.svg`), CC0 / project-owned placeholder art with zero external hotlinks.
-- **Placeholder 360° panoramas**: To be added in Task 3 under `public/tours/sample-3bhk/` (CC0 local files, no hotlinking, recorded here).
+- **Placeholder 360° panoramas** (CC0 1.0 Public Domain, downloaded locally into `public/tours/sample-3bhk/`, resized from `8192×4096` to `2048×1024` JPEG for mobile performance; no hotlinking):
+  - `living-room.jpg` (260.4 KB) — Poly Haven [`wooden_lounge`](https://polyhaven.com/a/wooden_lounge) (CC0)
+  - `kitchen.jpg` (331.6 KB) — Poly Haven [`kiara_interior`](https://polyhaven.com/a/kiara_interior) (CC0)
+  - `master-bedroom.jpg` (192.7 KB) — Poly Haven [`hotel_room`](https://polyhaven.com/a/hotel_room) (CC0)
+  - `balcony.jpg` (194.6 KB) — Poly Haven [`hotel_rooftop_balcony`](https://polyhaven.com/a/hotel_rooftop_balcony) (CC0)
