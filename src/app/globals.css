@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Color tokens from design-system/MASTER.md */
+  --color-bg: #F7F4EE;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #EDE8DF;
+  --color-ink: #1F201E;
+  --color-ink-muted: #57534C;
+  --color-border: #D8D1C5;
+  --color-border-strong: #857D70;
+  --color-bronze: #8A6539;
+  --color-bronze-dark: #6F502C;
+  --color-whatsapp: #1F6E4A;
+  --color-danger: #A63232;
+
+  /* Typography */
+  --font-serif: var(--font-newsreader), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+.font-heading {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Visible high-contrast keyboard focus ring (>= 3:1 against light surfaces) */
+:focus-visible {
+  outline: 2px solid var(--color-bronze-dark);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

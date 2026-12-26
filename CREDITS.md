@@ -1,0 +1,48 @@
+# Credits & Licenses
+
+All content in this repository is fictional sample data for demonstration purposes.
+
+## Software Dependencies
+
+### Runtime Dependencies
+
+| Package | Version | License | Purpose |
+|---|---|---|---|
+| `next` | `16.5.3` | MIT | App Router framework |
+| `react` | `19.3.1` | MIT | UI runtime |
+| `react-dom` | `19.3.1` | MIT | DOM renderer |
+| `lucide-react` | `1.96.0` | ISC | SVG UI icons (no emojis) |
+| `zod` | `4.6.7` | MIT | Build-time data validation (Task 2) |
+| `three` | `0.188.0` | MIT | Shared WebGL engine for 3D and 360° viewer |
+| `@react-three/fiber` | `9.8.2` | MIT | React renderer for Three.js (Task 4) |
+| `@react-three/drei` | `10.7.9` | MIT | Lightweight Three.js helpers (Task 4) |
+| `@photo-sphere-viewer/core` | `5.15.1` | MIT | 360° equirectangular panorama viewer (Task 3) |
+| `@photo-sphere-viewer/virtual-tour-plugin` | `5.15.1` | MIT | Linked room navigation for 360° tour (Task 3) |
+| `@photo-sphere-viewer/markers-plugin` | `5.15.1` | MIT | Room hotspots for 360° tour (Task 3) |
+
+### Development Dependencies
+
+| Package | Version | License | Purpose |
+|---|---|---|---|
+| `typescript` | `5.9.3` | Apache-2.0 | Strict static typing |
+| `tailwindcss` | `4.3.5` | MIT | Utility CSS styling |
+| `@tailwindcss/postcss` | `4.3.5` | MIT | PostCSS plugin for Tailwind v4 |
+| `@types/node` | `26.6.12` | MIT | Node.js type definitions |
+| `@types/react` | `19.3.4` | MIT | React type definitions |
+| `@types/react-dom` | `19.3.0` | MIT | React DOM type definitions |
+| `@types/three` | `0.188.0` | MIT | Three.js type definitions |
+
+### Peer-Dependency Compatibility Verified (`npm view`)
+- `three@0.188.0` satisfies:
+  - `@react-three/fiber@9.8.2` (`three: >=0.156`)
+  - `@react-three/drei@10.7.9` (`three: >=0.159`)
+  - `@photo-sphere-viewer/core@5.15.1` (`three: ^0.185.1`)
+- `react@19.3.1` & `react-dom@19.3.1` satisfy:
+  - `@react-three/fiber@9.8.2` (`>=19 <19.4`)
+  - `@react-three/drei@10.7.9` (`^19`)
+- `@photo-sphere-viewer/virtual-tour-plugin@5.15.1` and `markers-plugin@5.15.1` match `@photo-sphere-viewer/core@5.15.1`.
+
+## Media Assets
+- **Fonts**: `Newsreader` and `DM Sans` via Google Fonts (`next/font/google`, SIL Open Font License 1.1).
+- **Placeholder photos**: To be added in Task 2 (CC0 or generated, recorded here).
+- **Placeholder 360° panoramas**: To be added in Task 3 under `public/tours/sample-3bhk/` (CC0 local files, no hotlinking, recorded here).
