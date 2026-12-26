@@ -1,0 +1,33 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 786 >> stream
+BT /F1 18 Tf 50 760 Td (Sample Heights - Fictional Brochure Placeholder) Tj
+0 -28 Td /F1 11 Tf
+(Brand: Sample Realty \(Demo / Sample Content\)) Tj 0 -18 Td
+(Location: Sector 00, Demo Nagar, Sample City \(Fictional\)) Tj 0 -18 Td
+(RERA Reference: SAMPLE-RERA-000000 \(Fictional\)) Tj 0 -18 Td
+( ) Tj 0 -18 Td
+(Unit Configurations \(All prices and areas are fictional\):) Tj 0 -18 Td
+(- 3BHK Corner Residence: 1,240 sq. ft. | Guide price Rs 1.85 Cr) Tj 0 -18 Td
+(- 2BHK Courtyard Residence: 860 sq. ft. | Guide price Rs 1.18 Cr) Tj 0 -18 Td
+(- 1BHK Starter Residence: 510 sq. ft. | Guide price Rs 68 L) Tj 0 -18 Td
+( ) Tj 0 -18 Td
+(Replace public/brochures/sample-heights-brochure.pdf before launch.) Tj 0 -18 Td
+(No real property is offered for sale on this demo website.) Tj 0 -18 Td
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001078 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1148
+%%EOF

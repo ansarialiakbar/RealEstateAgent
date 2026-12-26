@@ -8,6 +8,8 @@ import { ExperiencePanel } from "@/components/listings/ExperiencePanel";
 import { Gallery } from "@/components/listings/Gallery";
 import { MapPlaceholder } from "@/components/listings/MapPlaceholder";
 import { Plan2D } from "@/components/listings/Plan2D";
+import { BrochureButton } from "@/components/visit/BrochureButton";
+import { SiteVisitForm } from "@/components/visit/SiteVisitForm";
 import { siteConfig } from "@/config/site";
 import { getListingById, listings } from "@/data/listings";
 import { formatInrShort, formatSqft } from "@/lib/format";
@@ -144,15 +146,8 @@ export default async function ListingDetailPage({
             </ul>
           </section>
 
-          <section className="rounded-lg border border-border bg-surface-muted p-5">
-            <h2 className="font-serif text-xl font-medium text-ink">
-              Site visit &amp; brochure
-            </h2>
-            <p className="mt-1.5 text-[14px] leading-relaxed text-ink-muted">
-              The WhatsApp-prefilled site visit form and sample brochure placeholder
-              will be added in Task 5.
-            </p>
-          </section>
+          <SiteVisitForm listingTitle={listing.title} />
+          <BrochureButton listingTitle={listing.title} />
         </aside>
       </div>
     </div>
