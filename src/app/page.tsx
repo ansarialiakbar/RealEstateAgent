@@ -5,13 +5,21 @@ import { ListingCard } from "@/components/listings/ListingCard";
 import { siteConfig } from "@/config/site";
 import { listings } from "@/data/listings";
 import { formatInrShort, formatSqft } from "@/lib/format";
+import { buildProjectJsonLd } from "@/lib/seo";
 
 export default function HomePage() {
   const featured = listings[0];
   const heroImage = featured?.images[0];
+  const jsonLd = buildProjectJsonLd();
 
   return (
     <div>
+      {jsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      )}
       {/* Dark green hero band */}
       <section className="surface-deep border-b border-brass bg-deep text-cream-on-deep">
         <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-12 lg:items-center lg:gap-12 lg:py-20">

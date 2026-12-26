@@ -4,7 +4,7 @@ import { DemoBanner } from "@/components/layout/DemoBanner";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { MobileContactBar } from "@/components/layout/MobileContactBar";
-import { siteConfig } from "@/config/site";
+import { buildBaseMetadata } from "@/lib/seo";
 import "./globals.css";
 
 const newsreader = Newsreader({
@@ -21,11 +21,7 @@ const dmSans = DM_Sans({
   display: "swap",
 });
 
-export const metadata: Metadata = {
-  title: `${siteConfig.brandName} — ${siteConfig.projectName} (Demo)`,
-  description: `Fictional sample apartment presentation for ${siteConfig.projectName} in ${siteConfig.city}. Demo / sample content only.`,
-  robots: siteConfig.demoMode ? { index: false, follow: false } : undefined,
-};
+export const metadata: Metadata = buildBaseMetadata();
 
 export default function RootLayout({
   children,

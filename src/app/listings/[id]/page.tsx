@@ -13,6 +13,7 @@ import { SiteVisitForm } from "@/components/visit/SiteVisitForm";
 import { siteConfig } from "@/config/site";
 import { getListingById, listings } from "@/data/listings";
 import { formatInrShort, formatSqft } from "@/lib/format";
+import { buildListingJsonLd } from "@/lib/seo";
 
 interface ListingDetailPageProps {
   params: Promise<{ id: string }>;
@@ -46,8 +47,16 @@ export default async function ListingDetailPage({
     notFound();
   }
 
+  const jsonLd = buildListingJsonLd(listing);
+
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
+      {jsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      )}
       <Link
         href="/listings"
         className="inline-flex min-h-[44px] items-center gap-2 rounded-md border border-deep bg-surface px-3.5 text-base font-medium text-deep transition-colors hover:bg-surface-muted"
